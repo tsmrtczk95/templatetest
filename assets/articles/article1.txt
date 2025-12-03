@@ -1,0 +1,4 @@
+This is a sample article for the WebXR template. Replace this text with your own content.
+
+- Use plain .txt or .md files.
+- PDFs can be placed in assets/articles and loaded with the PDF loader.
